@@ -1,4 +1,4 @@
-  !!⏰ Neon Chrono
+⏰ Neon Chrono
 A futuristic, hybrid desktop clock application built with Python and HTML/CSS.
 
 Neon Chrono is a lightweight desktop application that combines the powerful logic of Python with the beautiful styling capabilities of HTML5 & CSS3. It features a "Glassmorphism" UI, custom alarm sounds, and integrated Telegram Notifications to send alerts directly to your phone.
